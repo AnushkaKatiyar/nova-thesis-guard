@@ -1,0 +1,12 @@
+[
+  {
+    "title": "A Lightweight Study on Urban Air Quality Forecasting",
+    "abstract": "This thesis explores simple machine learning models for forecasting PM2.5 levels in medium-sized cities.",
+    "domain": "Environmental Data Science"
+  },
+  {
+    "title": "Improving Student Retention with Early Warning Signals",
+    "abstract": "This work proposes an intervention pipeline using attendance and assessment metadata to reduce dropout rates.",
+    "domain": "Education Analytics"
+  }
+]
